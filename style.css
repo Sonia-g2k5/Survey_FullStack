@@ -1,0 +1,111 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #fff0f5; /* pastel pink */
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #f8c8dc;
+  color: #333;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar a {
+  color: #333;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* PAGE */
+.page {
+  flex: 1;
+}
+
+/* HOME */
+.home-content {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.survey-btn {
+  margin-top: 20px;
+  padding: 10px 20px; /* smaller button */
+  background: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.survey-btn:hover {
+  background: #ff1493;
+}
+
+/* LOGIN */
+.login-box {
+  width: 300px;
+  margin: 80px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.login-box button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #ff69b4;
+  color: white;
+  border: none;
+}
+
+/* SURVEY */
+.container {
+  width: 450px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+}
+
+textarea {
+  height: 60px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #ff69b4;
+  color: white;
+  border: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #f8c8dc;
+  color: #333;
+}

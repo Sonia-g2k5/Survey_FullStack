@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TechNova Laptops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">TechNova Laptops</div>
+  <nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('survey')">Survey</a>
+    <a href="#" onclick="showPage('login')">Login</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="page">
+  <div class="home-content">
+    <h1>Welcome to TechNova</h1>
+    <p>We value your feedback to improve our laptop products.</p>
+    <button class="survey-btn" onclick="showPage('survey')">Take Survey</button>
+  </div>
+</section>
+
+<!-- LOGIN -->
+<section id="login" class="page">
+  <div class="login-box">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="alert('Login Successful')">Login</button>
+  </div>
+</section>
+
+<!-- SURVEY -->
+<section id="survey" class="page">
+  <div class="container">
+    <h1>Laptop Customer Survey</h1>
+
+    <form action="/submit" method="POST">
+
+      <h2>Basic Details</h2>
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="number" name="age" placeholder="Age">
+
+      <select name="gender">
+        <option>Male</option>
+        <option>Female</option>
+        <option>Prefer not to say</option>
+      </select>
+
+      <h2>Purchase Details</h2>
+      <input type="text" name="laptop" placeholder="Laptop Model" required>
+
+      <select name="purchase_place">
+        <option>Online</option>
+        <option>Retail Store</option>
+        <option>Dealer</option>
+      </select>
+
+      <select name="price">
+        <option>Below ₹30K</option>
+        <option>₹30K - ₹60K</option>
+        <option>₹60K - ₹1L</option>
+        <option>Above ₹1L</option>
+      </select>
+
+      <h2>Product Feedback</h2>
+      <label>Design (1-5)</label>
+      <input type="number" name="design" min="1" max="5">
+
+      <label>Display (1-5)</label>
+      <input type="number" name="display" min="1" max="5">
+
+      <label>Keyboard Comfort (1-5)</label>
+      <input type="number" name="keyboard" min="1" max="5">
+
+      <label>Build Quality (1-5)</label>
+      <input type="number" name="build" min="1" max="5">
+
+      <h2>Performance</h2>
+      <select name="usage">
+        <option>Gaming</option>
+        <option>Office Work</option>
+        <option>Programming</option>
+        <option>Design</option>
+        <option>Browsing</option>
+      </select>
+
+      <select name="expectation">
+        <option>Meets Expectations</option>
+        <option>Does Not Meet</option>
+      </select>
+
+      <h2>Battery & Heating</h2>
+      <select name="heating">
+        <option>No Heating</option>
+        <option>Sometimes</option>
+        <option>Overheats</option>
+      </select>
+
+      <select name="battery">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <h2>Support & Issues</h2>
+      <select name="issues">
+        <option>No Issues</option>
+        <option>Performance Issues</option>
+        <option>Battery Issues</option>
+        <option>Hardware Issues</option>
+      </select>
+
+      <label>Customer Service Rating (1-5)</label>
+      <input type="number" name="service" min="1" max="5">
+
+      <h2>Final Feedback</h2>
+      <textarea name="likes" placeholder="What did you like most?"></textarea>
+      <textarea name="improve" placeholder="What should we improve?"></textarea>
+
+      <h2>Recommendation</h2>
+      <select name="recommend">
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <button type="submit">Submit Feedback</button>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 TechNova Laptops | Customer Feedback System</p>
+</footer>
+
+<script>
+function showPage(page) {
+  document.getElementById("home").style.display = "none";
+  document.getElementById("survey").style.display = "none";
+  document.getElementById("login").style.display = "none";
+
+  document.getElementById(page).style.display = "block";
+}
+
+showPage("home");
+</script>
+
+</body>
+</html>
